@@ -1,0 +1,39 @@
+Imovel 
+Codigo do Imovel: 1
+Endereco: Rua das Flores, 123
+Data da Construcao: 2020-05-10
+Area Total: 250.0
+Area Construida: 200.0
+Quantidade de Dormitorios: 3
+Quantidade de Banheiros: 2
+Quantidade de Vagas da Garagem: 2
+Valor do IPTU: 1200.0
+Valor da Venda: 350000.0
+Valor do Aluguel: 1800.0
+Imovel 
+Codigo do Imovel: 2
+Endereco: Av. Central, 500
+Data da Construcao: 2018-01-15
+Area Total: 800.0
+Area Construida: 780.0
+Quantidade de Dormitorios: 10
+Quantidade de Banheiros: 20
+Quantidade de Vagas da Garagem: 5
+Valor do IPTU: 5000.0
+Valor da Venda: 1500000.0
+Valor do Aluguel: 8000.0
+Andar: 3
+Valor do Condominio: 100000.0
+Imovel 
+Codigo do Imovel: 3
+Endereco: Rua do Comercio, 50
+Data da Construcao: 2015-03-20
+Area Total: 300.0
+Area Construida: 280.0
+Quantidade de Dormitorios: 0
+Quantidade de Banheiros: 2
+Quantidade de Vagas da Garagem: 1
+Valor do IPTU: 2500.0
+Valor da Venda: 600000.0
+Valor do Aluguel: 4000.0
+Taxa do Imposto Federal: 50000.0

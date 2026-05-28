@@ -1,0 +1,19 @@
+Venda
+Codigo: 300
+Cliente: João da Silva
+Corretor: Fernanda Lima
+Imovel Codigo: 998
+Data Venda: 2024-03-15
+Valor Total: 618000.0
+Pagamento: Dinheiro
+Finalizada: true
+Venda
+Codigo: 301
+Cliente: Maria Oliveira
+Corretor: Carlos Eduardo
+Imovel Codigo: 999
+Data Venda: 2024-04-22
+Valor Total: 305000.0
+Pagamento: Cartão
+Finalizada: true
+

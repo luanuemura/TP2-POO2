@@ -1,0 +1,46 @@
+Aluguel 
+Codigo do Aluguel: 1
+Cliente: Usuario 
+Codigo do Usuario: 1
+Nome: Joao Silva
+CPF: 12345678900
+RG: 111111111
+Data de Nascimento: 1990-05-10
+Endereco: Rua do Cisne, 300
+CEP: 19000300
+Telefone: 999998888
+Email: joao@hotmail.com
+Data de Cadastro: 2020-05-10
+Corretor: Usuario 
+Codigo do Usuario: 3
+Nome: Carlos Eduardo
+CPF: 11122233344
+RG: 333333333
+Data de Nascimento: 1995-09-06
+Endereco: Rua Souza, 400
+CEP: 19000400
+Telefone: 932547698
+Email: carlos@hotmail.com
+CRECI: 11111
+Salario: 4000.0
+PIS: 2
+Data de Admissao: 2020-01-09
+Imovel: Imovel 
+Codigo do Imovel: 1
+Endereco: Rua das Flores, 123
+Data da Construcao: 2020-05-10
+Area Total: 250.0
+Area Construida: 200.0
+Quantidade de Dormitorios: 3
+Quantidade de Banheiros: 2
+Quantidade de Vagas da Garagem: 2
+Valor do IPTU: 1200.0
+Valor da Venda: 350000.0
+Valor do Aluguel: 1800.0
+Data do Aluguel: 2025-01-10
+Data da Devolucao: 2025-12-10
+Valor Total do Aluguel: 1800.0
+Forma de Pagamento: Pagamento em Dinheiro
+Seguro: false
+Finalizado: false
+Pago: false

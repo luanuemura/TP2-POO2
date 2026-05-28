@@ -1,0 +1,26 @@
+Aluguel
+Codigo: 200
+Cliente: João da Silva
+Corretor: Carlos Eduardo
+Imovel Codigo: 998
+Data Aluguel: 2024-01-10
+Data Devolucao: 2025-01-10
+Data Pagamento Mensal: 2024-01-10
+Valor Total: 1680.0
+Forma Pagamento: Dinheiro
+Seguro(s): 1
+Finalizado: false
+Pago: false
+Aluguel
+Codigo: 201
+Cliente: Maria Oliveira
+Corretor: Fernanda Lima
+Imovel Codigo: 999
+Data Aluguel: 2024-02-01
+Data Devolucao: 2025-02-01
+Data Pagamento Mensal: 2024-02-01
+Valor Total: 1800.0
+Forma Pagamento: Cartão
+Seguro(s): 1,2
+Finalizado: false
+Pago: false

@@ -1,0 +1,24 @@
+Seguro 
+Codigo do Seguro: 1
+Nome da Seguradora: Pontuar
+Tipo: Roubo
+Descricao: Cobertura contra roubo e furto
+Valor: 200.0
+Seguro 
+Codigo do Seguro: 2
+Nome da Seguradora: Pontuar
+Tipo: Incendio
+Descricao: Cobertura contra incendio
+Valor: 300.0
+Seguro 
+Codigo do Seguro: 3
+Nome da Seguradora: Pontuar
+Tipo: Desastres Naturais
+Descricao: Cobertura contra enchente, granizo, etc.
+Valor: 400.0
+Seguro 
+Codigo do Seguro: 4
+Nome da Seguradora: Pontuar
+Tipo: Completo
+Descricao: Cobertura total
+Valor: 700.0

@@ -1,0 +1,33 @@
+Usuario 
+Codigo do Usuario: 1
+Nome: Joao Silva
+CPF: 12345678900
+RG: 111111111
+Data de Nascimento: 1990-05-10
+Endereco: Rua do Cisne, 300
+CEP: 19000300
+Telefone: 999998888
+Email: joao@hotmail.com
+Data de Cadastro: 2020-05-10
+Usuario 
+Codigo do Usuario: 2
+Nome: Maria Antonia
+CPF: 13579246801
+RG: 222222222
+Data de Nascimento: 1995-10-31
+Endereco: Rua das Flores, 150
+CEP: 19000200
+Telefone: 911112222
+Email: maria@hotmail.com
+Data de Cadastro: 2020-05-11
+Usuario 
+Codigo do Usuario: 6
+Nome: jose
+CPF: 12382190328
+RG: 32173981
+Data de Nascimento: 1990-12-01
+Endereco: rua do leao, 290
+CEP: 83091231
+Telefone: 18123132
+Email: jose@hotmail.com
+Data de Cadastro: 2025-11-29

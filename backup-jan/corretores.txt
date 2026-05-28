@@ -1,0 +1,29 @@
+Usuario 
+Codigo do Usuario: 20
+Nome: Carlos Eduardo
+CPF: 11122233344
+RG: 333333333
+Data de Nascimento: 1995-09-06
+Endereco: Rua Souza, 400
+CEP: 19000400
+Telefone: 932547698
+Email: carlos@hotmail.com
+CRECI: 11111
+Salario: 4000.0
+PIS: 987654
+Data de Admissao: 2020-01-09
+Usuario 
+Codigo do Usuario: 21
+Nome: Fernanda Lima
+CPF: 55544433322
+RG: 998877665
+Data de Nascimento: 1992-03-18
+Endereco: Rua Alfa, 900
+CEP: 19022000
+Telefone: 18992030405
+Email: fernanda@gmail.com
+CRECI: 22222
+Salario: 4500.0
+PIS: 246810
+Data de Admissao: 2019-11-02
+

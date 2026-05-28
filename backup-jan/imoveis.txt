@@ -1,0 +1,43 @@
+Imovel
+Codigo: 998
+Endereco: Rua Azul, 200
+Data de Construcao: 2010-05-10
+Area Total: 120.0
+Area Construida: 95.0
+Dormitorios: 3
+Banheiros: 2
+Vagas Garagem: 2
+Valor IPTU: 850.0
+Valor Venda: 300000.0
+Valor Aluguel: 1500.0
+Tipo: Casa Residencial
+Imovel
+Codigo: 999
+Endereco: Avenida Central, 900
+Data de Construcao: 2015-09-20
+Area Total: 80.0
+Area Construida: 80.0
+Dormitorios: 2
+Banheiros: 1
+Vagas Garagem: 1
+Valor IPTU: 700.0
+Valor Venda: 250000.0
+Valor Aluguel: 1300.0
+Tipo: Predio Residencial
+Andar: 8
+Valor Condominio: 350.0
+Imovel
+Codigo: 1000
+Endereco: Rua do Comércio, 55
+Data de Construcao: 2018-03-12
+Area Total: 200.0
+Area Construida: 200.0
+Dormitorios: 0
+Banheiros: 2
+Vagas Garagem: 3
+Valor IPTU: 2200.0
+Valor Venda: 600000.0
+Valor Aluguel: 4500.0
+Tipo: Comercial
+Taxa Imposto Federal: 4.5
+

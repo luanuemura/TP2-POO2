@@ -1,0 +1,14 @@
+Usuario 
+Codigo do Usuario: 3
+Nome: Carlos Eduardo
+CPF: 11122233344
+RG: 333333333
+Data de Nascimento: 1995-09-06
+Endereco: Rua Souza, 400
+CEP: 19000400
+Telefone: 932547698
+Email: carlos@hotmail.com
+CRECI: 11111
+Salario: 4000.0
+PIS: 2
+Data de Admissao: 2020-01-09

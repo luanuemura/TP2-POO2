@@ -1,0 +1,13 @@
+Seguro
+Codigo: 50
+Seguradora: PortoSeguro
+Tipo: Incêndio
+Descricao: Cobertura básica contra incêndios
+Valor: 120.0
+Seguro
+Codigo: 51
+Seguradora: Allianz
+Tipo: Roubo
+Descricao: Proteção contra roubo e vandalismo
+Valor: 180.0
+

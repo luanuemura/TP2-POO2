@@ -1,0 +1,47 @@
+Venda 
+Codigo da Venda: 1
+Cliente: Usuario 
+Codigo do Usuario: 2
+Nome: Maria Antonia
+CPF: 13579246801
+RG: 222222222
+Data de Nascimento: 1995-10-31
+Endereco: Rua das Flores, 150
+CEP: 19000200
+Telefone: 911112222
+Email: maria@hotmail.com
+Data de Cadastro: 2020-05-11
+Corretor: Usuario 
+Codigo do Usuario: 3
+Nome: Carlos Eduardo
+CPF: 11122233344
+RG: 333333333
+Data de Nascimento: 1995-09-06
+Endereco: Rua Souza, 400
+CEP: 19000400
+Telefone: 932547698
+Email: carlos@hotmail.com
+CRECI: 11111
+Salario: 4000.0
+PIS: 2
+Data de Admissao: 2020-01-09
+Imovel: Imovel 
+Codigo do Imovel: 3
+Endereco: Rua do Comercio, 50
+Data da Construcao: 2015-03-20
+Area Total: 300.0
+Area Construida: 280.0
+Quantidade de Dormitorios: 0
+Quantidade de Banheiros: 2
+Quantidade de Vagas da Garagem: 1
+Valor do IPTU: 2500.0
+Valor da Venda: 600000.0
+Valor do Aluguel: 4000.0
+Taxa do Imposto Federal: 50000.0
+Data da Venda: 2025-09-20
+Valor Total da Venda: 612000.0
+Pagamento: Pagamento com Cartao
+Nome: Maria Souza
+Bandeira: Visa
+Numero: 1234-5678-9012-3456
+Finalizada: false
